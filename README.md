@@ -37,3 +37,7 @@ npm run package:mac
 ## Data
 
 Snapshots and settings stay on disk under the Electron user-data directory. Nothing is uploaded.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
