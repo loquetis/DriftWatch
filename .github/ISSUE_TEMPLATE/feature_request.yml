@@ -1,0 +1,63 @@
+name: Feature request
+description: Suggest an improvement for DriftWatch snapshots, diffs, rollback, or the desktop app
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature. Describe the problem and the change you want.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or frustrating today?
+      placeholder: When I compare snapshots, I want to…
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should DriftWatch behave?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches or workarounds you tried.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Snapshots / collectors
+        - Diff timeline / search
+        - Rollback
+        - Export / reports
+        - Settings / scheduling
+        - Packaging / install
+        - Other
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: OS / platform
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Any / not platform-specific
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Mockups, screenshots, or related issues.
+    validations:
+      required: false
